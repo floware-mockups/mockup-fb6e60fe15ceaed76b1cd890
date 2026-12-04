@@ -1,0 +1,235 @@
+{
+  "title": "Ripartizione annuale delle ore di servizio",
+  "description": "Inserisci il monte ore annuo e le percentuali di impiego per ufficio. Il sistema calcola le ore per settore e prepara il riepilogo da controllare.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "dati-annuali",
+      "title": "1. Dati annuali",
+      "description": "Indica il dipendente e il monte ore dell’anno. I dati sono inventati.",
+      "metrics": [
+        {
+          "label": "Relazioni da completare",
+          "value": "3"
+        },
+        {
+          "label": "Pronte per il controllo",
+          "value": "2"
+        },
+        {
+          "label": "Anno di riferimento",
+          "value": "2026"
+        }
+      ],
+      "columns": [
+        "Dipendente",
+        "Anno",
+        "Monte ore annuo",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Lumo Vela",
+          "2026",
+          "1.560",
+          "Da ripartire"
+        ],
+        [
+          "Nubi Sera",
+          "2026",
+          "1.480",
+          "Da ripartire"
+        ],
+        [
+          "Timo Riva",
+          "2026",
+          "1.520",
+          "In controllo"
+        ],
+        [
+          "Vela Neri",
+          "2026",
+          "1.600",
+          "Calcolo pronto"
+        ],
+        [
+          "Lumo Brina",
+          "2026",
+          "1.440",
+          "Da ripartire"
+        ],
+        [
+          "Nubi Alba",
+          "2026",
+          "1.500",
+          "Calcolo pronto"
+        ]
+      ],
+      "form": [
+        "Dipendente",
+        "Anno",
+        "Monte ore annuo",
+        "Stato"
+      ]
+    },
+    {
+      "id": "percentuali-uffici",
+      "title": "2. Percentuali per ufficio",
+      "description": "Indica quanto del tempo annuo è stato dedicato a ciascun ufficio. Le percentuali devono arrivare al 100%.",
+      "metrics": [
+        {
+          "label": "Ripartizioni da completare",
+          "value": "3"
+        },
+        {
+          "label": "Percentuali da verificare",
+          "value": "1"
+        },
+        {
+          "label": "Totale richiesto",
+          "value": "100%"
+        }
+      ],
+      "columns": [
+        "Dipendente",
+        "Ufficio",
+        "Percentuale impiego",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Lumo Vela",
+          "Segreteria",
+          "40%",
+          "Da verificare"
+        ],
+        [
+          "Lumo Vela",
+          "Personale",
+          "35%",
+          "Da verificare"
+        ],
+        [
+          "Lumo Vela",
+          "Atti",
+          "25%",
+          "Da verificare"
+        ],
+        [
+          "Nubi Sera",
+          "Segreteria",
+          "50%",
+          "Da verificare"
+        ],
+        [
+          "Nubi Sera",
+          "Personale",
+          "30%",
+          "Da verificare"
+        ],
+        [
+          "Nubi Sera",
+          "Atti",
+          "20%",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Dipendente",
+        "Ufficio",
+        "Percentuale impiego",
+        "Stato"
+      ]
+    },
+    {
+      "id": "ore-per-settore",
+      "title": "3. Ore calcolate per settore",
+      "description": "Controlla la ripartizione automatica delle ore e completa il riepilogo annuale.",
+      "metrics": [
+        {
+          "label": "Ore calcolate",
+          "value": "4.600"
+        },
+        {
+          "label": "Riepiloghi da controllare",
+          "value": "2"
+        },
+        {
+          "label": "Relazioni pronte",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Dipendente",
+        "Ufficio",
+        "Monte ore annuo",
+        "Percentuale impiego",
+        "Ore assegnate",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Lumo Vela",
+          "Segreteria",
+          "1.560",
+          "40%",
+          "624",
+          "Da controllare"
+        ],
+        [
+          "Lumo Vela",
+          "Personale",
+          "1.560",
+          "35%",
+          "546",
+          "Da controllare"
+        ],
+        [
+          "Lumo Vela",
+          "Atti",
+          "1.560",
+          "25%",
+          "390",
+          "Da controllare"
+        ],
+        [
+          "Nubi Sera",
+          "Segreteria",
+          "1.480",
+          "50%",
+          "740",
+          "Pronto"
+        ],
+        [
+          "Nubi Sera",
+          "Personale",
+          "1.480",
+          "30%",
+          "444",
+          "Pronto"
+        ],
+        [
+          "Nubi Sera",
+          "Atti",
+          "1.480",
+          "20%",
+          "296",
+          "Pronto"
+        ]
+      ],
+      "form": [
+        "Dipendente",
+        "Ufficio",
+        "Monte ore annuo",
+        "Percentuale impiego",
+        "Ore assegnate",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "pratica",
+  "theme": {
+    "palette": "bordeaux-oro",
+    "fonts": "classico"
+  }
+}
